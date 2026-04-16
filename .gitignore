@@ -1,0 +1,25 @@
+# Tosca & SAP Excellence Framework - Gitignore
+
+# Windows thumbnails
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+results.xml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Jenkins
+*.groovy.old
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.bak
